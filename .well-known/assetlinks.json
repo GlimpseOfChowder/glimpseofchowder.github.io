@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.streetarchivemap.app",
+    "sha256_cert_fingerprints": ["9D:60:80:BF:98:B6:D1:E5:CF:CC:C1:13:B5:4C:FB:FD:24:4D:4B:1C:C7:3C:43:46:61:E1:FC:B5:DE:BC:D4:D8"]
+  }
+}]
